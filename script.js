@@ -29,7 +29,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // ===================================
 
   if (backgroundMusic) {
-    backgroundMusic.volume = 0.35;
+    backgroundMusic.volume = 0.1;
     backgroundMusic.loop = true;
   }
 
