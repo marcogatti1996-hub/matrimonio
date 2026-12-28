@@ -1,3 +1,7 @@
+/* ===================================
+   GENERALE
+=================================== */
+
 * {
   box-sizing: border-box;
 }
@@ -23,7 +27,9 @@ body {
   min-height: 100vh;
 }
 
-/* INTRO */
+/* ===================================
+   INTRO
+=================================== */
 
 .intro-screen {
   display: flex;
@@ -85,7 +91,9 @@ body {
   color: #a07d4f;
 }
 
-/* TITOLI NOMI - 3 RIGHE FISSE */
+/* ===================================
+   NOMI SPOSI
+=================================== */
 
 .wedding-names {
   margin: 0;
@@ -105,8 +113,6 @@ body {
   white-space: nowrap;
 }
 
-/* Intro title */
-
 .luxury-card .wedding-names span:first-child,
 .luxury-card .wedding-names span:last-child {
   font-size: clamp(4.2rem, 8vw, 6.4rem);
@@ -120,8 +126,6 @@ body {
   color: #b08a55;
   margin: 0.05em 0;
 }
-
-/* Hero title */
 
 .hero-luxury .wedding-names span:first-child,
 .hero-luxury .wedding-names span:last-child {
@@ -160,6 +164,10 @@ body {
   line-height: 1.7;
 }
 
+/* ===================================
+   PULSANTE APERTURA
+=================================== */
+
 .open-btn {
   margin-top: 34px;
   padding: 14px 34px;
@@ -185,7 +193,9 @@ body {
     inset 0 1px 0 rgba(255, 255, 255, 0.35);
 }
 
-/* VIDEO */
+/* ===================================
+   VIDEO
+=================================== */
 
 .fullscreen-layer {
   position: fixed;
@@ -217,7 +227,9 @@ body {
   opacity: 0;
 }
 
-/* SITO FINALE */
+/* ===================================
+   SITO FINALE
+=================================== */
 
 .invitation-screen {
   position: relative;
@@ -285,7 +297,9 @@ body {
   -webkit-backdrop-filter: blur(10px);
 }
 
-/* COUNTDOWN */
+/* ===================================
+   COUNTDOWN
+=================================== */
 
 .countdown-panel {
   padding: 36px 26px 34px;
@@ -312,11 +326,7 @@ body {
 .countdown-box {
   padding: 26px 14px;
   border-radius: 22px;
-  background: linear-gradient(
-    180deg,
-    rgba(255, 255, 255, 0.82),
-    rgba(247, 241, 235, 0.86)
-  );
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.82), rgba(247, 241, 235, 0.86));
   border: 1px solid rgba(212, 175, 55, 0.18);
   box-shadow:
     0 12px 25px rgba(115, 85, 45, 0.06),
@@ -346,7 +356,9 @@ body {
   color: #6f5d50;
 }
 
-/* STORY TIMELINE */
+/* ===================================
+   STORIA
+=================================== */
 
 .story-section {
   padding: 44px 28px;
@@ -387,12 +399,7 @@ body {
   left: 50%;
   width: 2px;
   transform: translateX(-50%);
-  background: linear-gradient(
-    to bottom,
-    rgba(201, 164, 106, 0.15),
-    #c9a46a,
-    rgba(201, 164, 106, 0.15)
-  );
+  background: linear-gradient(to bottom, rgba(201, 164, 106, 0.15), #c9a46a, rgba(201, 164, 106, 0.15));
   opacity: 0.45;
 }
 
@@ -491,11 +498,7 @@ body {
 }
 
 .story-content {
-  background: linear-gradient(
-    180deg,
-    rgba(255, 255, 255, 0.92),
-    rgba(248, 243, 237, 0.96)
-  );
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.92), rgba(248, 243, 237, 0.96));
   border: 1px solid rgba(212, 175, 55, 0.18);
   border-radius: 26px;
   padding: 26px 24px 24px;
@@ -511,12 +514,7 @@ body {
   inset: 0 auto auto 0;
   width: 100%;
   height: 4px;
-  background: linear-gradient(
-    to right,
-    rgba(201, 164, 106, 0.1),
-    #c9a46a,
-    rgba(201, 164, 106, 0.1)
-  );
+  background: linear-gradient(to right, rgba(201, 164, 106, 0.1), #c9a46a, rgba(201, 164, 106, 0.1));
 }
 
 .story-step {
@@ -563,7 +561,9 @@ body {
   line-height: 1.85;
 }
 
-/* EVENTO */
+/* ===================================
+   EVENTO
+=================================== */
 
 .event-section {
   padding: 38px 28px;
@@ -666,7 +666,9 @@ body {
   display: block;
 }
 
-/* NUOVA SEZIONE ALLOGGI */
+/* ===================================
+   ALLOGGI
+=================================== */
 
 .accommodation-section {
   padding: 44px 36px;
@@ -718,12 +720,7 @@ body {
   left: 15%;
   right: 15%;
   height: 2px;
-  background: linear-gradient(
-    to right,
-    transparent,
-    #c9a46a,
-    transparent
-  );
+  background: linear-gradient(to right, transparent, #c9a46a, transparent);
 }
 
 .accommodation-progress-icon {
@@ -734,11 +731,7 @@ body {
   align-items: center;
   justify-content: center;
   border-radius: 50%;
-  background: linear-gradient(
-    135deg,
-    #dfc392 0%,
-    #b88a54 100%
-  );
+  background: linear-gradient(135deg, #dfc392 0%, #b88a54 100%);
   color: #fff;
   font-size: 1.7rem;
   box-shadow:
@@ -775,12 +768,7 @@ body {
   width: 90px;
   height: 1px;
   margin: 28px auto 18px;
-  background: linear-gradient(
-    to right,
-    transparent,
-    #c9a46a,
-    transparent
-  );
+  background: linear-gradient(to right, transparent, #c9a46a, transparent);
 }
 
 .accommodation-progress-footer {
@@ -790,7 +778,9 @@ body {
   color: #b08a55;
 }
 
-/* GIFT SECTION */
+/* ===================================
+   VIAGGIO DI NOZZE
+=================================== */
 
 .gift-section {
   padding: 18px 24px 22px;
@@ -885,11 +875,7 @@ body {
 .gift-iban-card {
   padding: 24px 22px;
   border-radius: 22px;
-  background: linear-gradient(
-    180deg,
-    rgba(255, 255, 255, 0.88),
-    rgba(247, 241, 235, 0.92)
-  );
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.88), rgba(247, 241, 235, 0.92));
   border: 1px solid rgba(212, 175, 55, 0.18);
   box-shadow:
     0 12px 28px rgba(80, 55, 30, 0.07),
@@ -961,7 +947,9 @@ body {
   }
 }
 
-/* LOVE NOTE */
+/* ===================================
+   MESSAGGIO FINALE
+=================================== */
 
 .love-note {
   text-align: center;
@@ -985,7 +973,79 @@ body {
   font-size: 1.05rem;
 }
 
-/* TABLET */
+/* ===================================
+   PULSANTE MUSICA
+=================================== */
+
+.music-toggle {
+  position: fixed;
+  bottom: 26px;
+  right: 26px;
+  width: 54px;
+  height: 54px;
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  border-radius: 50%;
+  background: linear-gradient(135deg, #dfc392 0%, #b88a54 100%);
+  color: #ffffff;
+  font-size: 1.65rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 10000;
+  box-shadow:
+    0 10px 26px rgba(80, 55, 30, 0.20),
+    inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    opacity 0.25s ease;
+}
+
+.music-toggle:hover {
+  transform: translateY(-3px);
+  box-shadow:
+    0 14px 30px rgba(80, 55, 30, 0.28),
+    inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+.music-toggle:active {
+  transform: scale(0.94);
+}
+
+.music-toggle.music-off {
+  background: rgba(255, 255, 255, 0.92);
+  color: #a07d4f;
+  border: 1px solid rgba(212, 175, 55, 0.35);
+}
+
+.music-toggle:not(.music-off) {
+  animation: musicPulse 3s ease-in-out infinite;
+}
+
+@keyframes musicPulse {
+  0% {
+    box-shadow:
+      0 0 0 0 rgba(201, 164, 106, 0.25),
+      0 10px 26px rgba(80, 55, 30, 0.20);
+  }
+
+  50% {
+    box-shadow:
+      0 0 0 9px rgba(201, 164, 106, 0),
+      0 12px 28px rgba(80, 55, 30, 0.22);
+  }
+
+  100% {
+    box-shadow:
+      0 0 0 0 rgba(201, 164, 106, 0),
+      0 10px 26px rgba(80, 55, 30, 0.20);
+  }
+}
+
+/* ===================================
+   TABLET
+=================================== */
 
 @media (max-width: 900px) {
 
@@ -1034,7 +1094,9 @@ body {
   }
 }
 
-/* SMARTPHONE */
+/* ===================================
+   SMARTPHONE
+=================================== */
 
 @media (max-width: 560px) {
 
@@ -1160,7 +1222,7 @@ body {
     border-radius: 18px;
   }
 
-  /* ALLOGGI SU SMARTPHONE */
+  /* ALLOGGI */
 
   .accommodation-section {
     padding: 30px 18px;
@@ -1197,5 +1259,25 @@ body {
 
   .accommodation-progress-footer {
     font-size: 1.9rem;
+  }
+
+  /* PULSANTE MUSICA */
+
+  .music-toggle {
+    width: 46px;
+    height: 46px;
+    bottom: 18px;
+    right: 18px;
+    font-size: 1.4rem;
+  }
+}
+
+/* ===================================
+   ACCESSIBILITA'
+=================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .music-toggle {
+    animation: none !important;
   }
 }
