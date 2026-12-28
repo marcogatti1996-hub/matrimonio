@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Marco & Laura</title>
+  <title>Marco &amp; Laura</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,6 +12,12 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+  <!-- MUSICA DI SOTTOFONDO -->
+  <audio id="backgroundMusic" loop preload="auto">
+    <source src="audio/musica_matrimonio.mp3" type="audio/mpeg">
+    Il tuo browser non supporta la riproduzione audio.
+  </audio>
 
   <section id="intro-screen" class="screen intro-screen">
     <div class="luxury-card">
@@ -33,8 +39,15 @@
     </div>
   </section>
 
+  <!-- VIDEO DELLA BUSTA SENZA AUDIO -->
   <section id="video-container" class="fullscreen-layer hidden video-fade">
-    <video id="introVideo" class="fullscreen-video" playsinline preload="auto">
+    <video
+      id="introVideo"
+      class="fullscreen-video"
+      playsinline
+      preload="auto"
+      muted
+    >
       <source src="video/Video_Busta.mp4" type="video/mp4">
       Il tuo browser non supporta il video.
     </video>
@@ -275,7 +288,7 @@
         </div>
       </section>
 
-      <!-- NUOVA SEZIONE ALLOGGI -->
+      <!-- SEZIONE ALLOGGI -->
       <section class="luxury-panel accommodation-section">
 
         <p class="section-label">Dove soggiornare</p>
@@ -396,6 +409,18 @@
 
     </div>
   </section>
+
+  <!-- PULSANTE MUSICA -->
+  <button
+    id="musicToggle"
+    class="music-toggle hidden music-off"
+    type="button"
+    aria-label="Attiva musica"
+    aria-pressed="false"
+    title="Attiva o disattiva la musica"
+  >
+    ♪
+  </button>
 
   <script src="script.js"></script>
 </body>
