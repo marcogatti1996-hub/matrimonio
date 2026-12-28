@@ -11,6 +11,7 @@
 
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
   <!-- MUSICA DI SOTTOFONDO -->
@@ -19,6 +20,7 @@
     Il tuo browser non supporta la riproduzione audio.
   </audio>
 
+  <!-- SCHERMATA INIZIALE -->
   <section id="intro-screen" class="screen intro-screen">
     <div class="luxury-card">
       <p class="eyebrow">Wedding Invitation</p>
@@ -31,7 +33,9 @@
 
       <div class="divider"></div>
       <p class="date">10 Ottobre 2027</p>
-      <p class="subtitle">Siete invitati ad aprire la nostra busta digitale</p>
+      <p class="subtitle">
+        Siete invitati ad aprire la nostra busta digitale
+      </p>
 
       <button id="startVideoBtn" class="open-btn" type="button">
         Apri la busta
@@ -39,7 +43,7 @@
     </div>
   </section>
 
-  <!-- VIDEO DELLA BUSTA SENZA AUDIO -->
+  <!-- VIDEO BUSTA SENZA AUDIO -->
   <section id="video-container" class="fullscreen-layer hidden video-fade">
     <video
       id="introVideo"
@@ -53,11 +57,14 @@
     </video>
   </section>
 
+  <!-- SITO MATRIMONIO -->
   <section id="invitation" class="screen invitation-screen hidden">
     <div class="invitation-bg-glow invitation-bg-glow-1"></div>
     <div class="invitation-bg-glow invitation-bg-glow-2"></div>
 
     <div class="site-shell">
+
+      <!-- INTESTAZIONE -->
       <header class="hero-luxury">
         <p class="eyebrow">Wedding Day</p>
 
@@ -69,6 +76,7 @@
 
         <div class="hero-divider"></div>
         <p class="site-date">10 Ottobre 2027</p>
+
         <p class="welcome">
           Con gioia vi diamo il benvenuto nel nostro sito di matrimonio
         </p>
@@ -84,14 +92,17 @@
             <span id="days">00</span>
             <small>Giorni</small>
           </div>
+
           <div class="countdown-box">
             <span id="hours">00</span>
             <small>Ore</small>
           </div>
+
           <div class="countdown-box">
             <span id="minutes">00</span>
             <small>Minuti</small>
           </div>
+
           <div class="countdown-box">
             <span id="seconds">00</span>
             <small>Secondi</small>
@@ -101,327 +112,4 @@
         <p id="countdown-message" class="countdown-message hidden">
           Il nostro giorno è arrivato 💍
         </p>
-      </section>
-
-      <!-- LA NOSTRA STORIA -->
-      <section class="luxury-panel story-section">
-        <div class="story-header">
-          <p class="section-label">La nostra storia</p>
-          <h2>Un viaggio d’amore, tappa dopo tappa</h2>
-          <p class="story-intro">
-            Alcuni momenti restano per sempre: incontri, sorrisi, promesse e sogni
-            che ci hanno accompagnati fino a qui.
-          </p>
-        </div>
-
-        <div class="story-timeline">
-
-          <article class="story-row">
-            <div class="story-photo">
-              <img src="foto/Foto1.jpeg" alt="Il primo incontro" class="photo-lower-1">
-            </div>
-            <div class="story-content">
-              <span class="story-step">23</span>
-              <span class="story-date">Novembre 2022</span>
-              <h3>Il primo incontro</h3>
-              <p>
-                Il destino ci ha legati fin da subito, fin da quando ci siamo trovati
-                a una manciata di chilometri di distanza, il nostro filo rosso ha
-                iniziato a tirarci con forza l'una verso l'altro.
-                Il punto di incontro è stato davanti a un cocktail,
-                chi l'avrebbe mai detto?!
-              </p>
-            </div>
-          </article>
-
-          <article class="story-row reverse">
-            <div class="story-photo">
-              <img src="foto/Matrimonio_Enzo.jpeg" alt="Un momento speciale insieme">
-            </div>
-            <div class="story-content">
-              <span class="story-step">20</span>
-              <span class="story-date">Maggio 2023</span>
-              <h3>Continuando il viaggio insieme</h3>
-              <p>
-                Incredibilmente ogni tanto siamo eleganti anche noi?!
-                Eravamo solo all'inizio ma ci sentivamo come se nessuno
-                potesse fare a meno l'uno dell'altra, come se fino a quel momento
-                fossimo sempre stati insieme.
-              </p>
-            </div>
-          </article>
-
-          <article class="story-row">
-            <div class="story-photo">
-              <img src="foto/Aereo.jpeg" alt="Un viaggio condiviso">
-            </div>
-            <div class="story-content">
-              <span class="story-step">13</span>
-              <span class="story-date">Agosto 2023</span>
-              <h3>Un'avventura condivisa</h3>
-              <p>
-                La nostra prima avventura spericolata, in cui entrambi
-                abbiamo affrontato le nostre paure:
-                insieme è stato più facile.
-              </p>
-            </div>
-          </article>
-
-          <article class="story-row reverse">
-            <div class="story-photo">
-              <img src="foto/Gatti.jpeg" alt="Una quotidianità piena d'amore" class="photo-lower-4">
-            </div>
-            <div class="story-content">
-              <span class="story-step">25</span>
-              <span class="story-date">Novembre 2025</span>
-              <h3>I nostri amori pelosi</h3>
-              <p>
-                Con l'arrivo di Roger abbiamo iniziato a condividere il nostro
-                amore per qualcun altro.
-                Dopo due anni abbiamo allargato i nostri orizzonti e anche
-                la nostra strana famiglia con Oscar:
-                riempiono la casa di amore, dolcezza e piccoli disastri.
-              </p>
-            </div>
-          </article>
-
-          <article class="story-row">
-            <div class="story-photo">
-              <img src="foto/Proposta.jpeg" alt="La proposta di matrimonio">
-            </div>
-            <div class="story-content">
-              <span class="story-step">15</span>
-              <span class="story-date">Dicembre 2025</span>
-              <h3>La proposta</h3>
-              <p>
-                Molto impegno e una buona dose di fortuna hanno permesso
-                di rendere questa nottata memorabile nonostante la neve
-                e il vento polare.
-                Tre archi di aurora e una pioggia di stelle cadenti hanno
-                creato lo sfondo perfetto per dire finalmente: "Sì".
-              </p>
-            </div>
-          </article>
-
-          <article class="story-row reverse">
-            <div class="story-photo">
-              <img src="foto/Anello.jpeg" alt="Il nostro grande giorno">
-            </div>
-            <div class="story-content">
-              <span class="story-step">06</span>
-              <span class="story-date">10 Ottobre 2027</span>
-              <h3>Il nostro grande giorno</h3>
-              <p>
-                Il giorno in cui celebreremo il nostro amore.
-                Vi aspettiamo per condividere con voi la nostra felicità.
-              </p>
-            </div>
-          </article>
-
-        </div>
-      </section>
-
-      <!-- DETTAGLI EVENTO -->
-      <section class="luxury-panel event-section">
-        <p class="section-label">Dettagli del giorno</p>
-        <h2>Vi aspettiamo a Villa Malliana</h2>
-
-        <div class="event-content">
-          <div class="event-info">
-            <div class="event-block">
-              <h3>Cerimonia &amp; Ricevimento</h3>
-
-              <p><strong>Ore 11:30</strong></p>
-
-              <p>Villa Malliana</p>
-              <p>Viale Alcide de Gasperi 4</p>
-              <p>24030 Almenno San Bartolomeo (BG)</p>
-
-              <p>
-                La cerimonia e il ricevimento si terranno nella stessa location,
-                per vivere insieme ogni momento della giornata.
-              </p>
-            </div>
-
-            <div class="map-links">
-              <a
-                class="map-btn"
-                href="https://www.google.com/maps/search/?api=1&query=Villa+Malliana+Viale+Alcide+de+Gasperi+4+24030+Almenno+San+Bartolomeo+BG"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Apri su Google Maps
-              </a>
-
-              <a
-                class="map-btn secondary"
-                href="https://www.google.com/maps/dir/?api=1&destination=Villa+Malliana+Viale+Alcide+de+Gasperi+4+24030+Almenno+San+Bartolomeo+BG"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Imposta destinazione
-              </a>
-
-              <a
-                class="map-btn rsvp-btn"
-                href="https://docs.google.com/forms/d/1MSCup8Q4XhmUydphgGztcKMqLdr1XMWJt0swyZDGdG8/viewform"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Conferma la tua presenza
-              </a>
-            </div>
-          </div>
-
-          <div class="map-preview">
-            <iframe
-              title="Mappa di Villa Malliana"
-              src="https://www.google.com/maps?q=Villa+Malliana+Viale+Alcide+de+Gasperi+4+24030+Almenno+San+Bartolomeo+BG&output=embed"
-              width="100%"
-              height="100%"
-              style="border:0;"
-              allowfullscreen
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade">
-            </iframe>
-          </div>
-        </div>
-      </section>
-
-      <!-- SEZIONE ALLOGGI -->
-      <section class="luxury-panel accommodation-section">
-
-        <p class="section-label">Dove soggiornare</p>
-
-        <h2>Un soggiorno speciale, a pochi passi da noi</h2>
-
-        <p class="accommodation-intro">
-          Sappiamo che alcuni di voi potrebbero desiderare di fermarsi
-          nelle vicinanze di Villa Malliana, per vivere questa giornata
-          con tutta la tranquillità che merita.
-        </p>
-
-        <p class="accommodation-intro">
-          Per rendere il vostro soggiorno ancora più piacevole,
-          stiamo valutando alcune strutture ricettive della zona.
-          In base alle richieste di pernottamento che riceveremo,
-          ci metteremo in contatto con le strutture per verificare
-          la possibilità di riservare condizioni agevolate
-          ai nostri invitati.
-        </p>
-
-        <div class="accommodation-progress">
-
-          <div class="accommodation-progress-icon" aria-hidden="true">
-            ✦
-          </div>
-
-          <p class="accommodation-progress-label">
-            Coming Soon
-          </p>
-
-          <h3>Stiamo lavorando per voi...</h3>
-
-          <p>
-            Le informazioni sulle strutture disponibili e sulle
-            eventuali convenzioni saranno pubblicate prossimamente.
-          </p>
-
-          <div class="accommodation-progress-line"></div>
-
-          <span class="accommodation-progress-footer">
-            Marco &amp; Laura
-          </span>
-
-        </div>
-
-      </section>
-
-      <!-- VIAGGIO DI NOZZE -->
-      <section class="luxury-panel gift-section">
-        <button
-          class="gift-toggle"
-          id="giftToggle"
-          aria-expanded="false"
-          aria-controls="giftContent"
-          type="button"
-        >
-          <span class="gift-toggle-copy">
-            <span class="section-label gift-label-inline">Viaggio di nozze</span>
-            <span class="gift-toggle-text">Un pensiero per il nostro viaggio</span>
-            <span class="gift-toggle-subtext">
-              Se hai piacere di accompagnarci anche in questa avventura clicca sul tasto +
-            </span>
-          </span>
-
-          <span class="gift-toggle-icon" id="giftToggleIcon" aria-hidden="true">+</span>
-        </button>
-
-        <div class="gift-content hidden" id="giftContent">
-          <div class="gift-content-inner">
-            <h2>Il regalo più bello sarà avervi con noi</h2>
-
-            <p class="gift-intro">
-              La vostra presenza renderà questo giorno ancora più speciale.
-              Per chi lo desidera, sarà possibile dedicarci un pensiero
-              per il nostro viaggio di nozze, che porteremo con noi
-              tra ricordi, emozioni e nuovi luoghi da scoprire insieme.
-            </p>
-
-            <div class="gift-iban-card">
-              <p class="gift-iban-label">Coordinate per il regalo</p>
-
-              <p class="gift-iban" id="giftIban">
-                IT76V0306234210000002775880
-              </p>
-
-              <p class="gift-name">
-                Intestatario: Marco Gatti e Laura Cucinotta
-              </p>
-
-              <p class="gift-name">
-                Causale: Regalo viaggio di nozze
-              </p>
-
-              <button class="copy-iban-btn" id="copyIbanBtn" type="button">
-                Copia IBAN
-              </button>
-
-              <p class="copy-feedback hidden" id="copyFeedback">
-                IBAN copiato negli appunti
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- MESSAGGIO FINALE -->
-      <section class="luxury-panel love-note">
-        <p class="section-label">Un pensiero</p>
-
-        <h2>Non vediamo l’ora di condividere questo giorno con voi</h2>
-
-        <p>
-          Ogni vostra presenza renderà questo momento ancora più speciale,
-          prezioso e indimenticabile.
-        </p>
-      </section>
-
-    </div>
-  </section>
-
-  <!-- PULSANTE MUSICA -->
-  <button
-    id="musicToggle"
-    class="music-toggle hidden music-off"
-    type="button"
-    aria-label="Attiva musica"
-    aria-pressed="false"
-    title="Attiva o disattiva la musica"
-  >
-    ♪
-  </button>
-
-  <script src="script.js"></script>
-</body>
-</html>
+      <
